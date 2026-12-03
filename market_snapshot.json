@@ -1,8 +1,8 @@
 {
   "schema": "lithium-monitor/6",
-  "generated_at": "2026-12-02T15:18:20+08:00",
-  "fx_usdcny": 6.6646,
-  "fx_date": "2026-12-01",
+  "generated_at": "2026-12-03T20:04:33+08:00",
+  "fx_usdcny": 6.6605,
+  "fx_date": "2026-12-02",
   "params": {
     "li2o_to_lce": 2.473,
     "sc6_grade_pct": 6.0,
@@ -20,12 +20,12 @@
   "feeds": {
     "fx": {
       "status": "ok",
-      "last_date": "2026-12-01",
+      "last_date": "2026-12-02",
       "note": "ECB reference rate, published ~16:00 CET: the 17:37 AWST job normally sees the previous ECB business day. Reference rate, not a live quote."
     },
     "curve": {
       "status": "ok",
-      "last_date": "2026-12-01",
+      "last_date": "2026-12-03",
       "note": "12 contracts. Uses the Sina settle column when present, else close. Expiry dates are not modelled."
     },
     "smm_spot": {
@@ -35,44 +35,44 @@
     },
     "equities": {
       "status": "ok",
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-03",
       "note": "LTR.AX / PLS.AX via yfinance (unofficial). Bars dated today before 16:30 Sydney are flagged intraday and excluded from comparisons."
     },
     "receipts": {
       "status": "ok",
-      "last_date": "2026-12-01",
+      "last_date": "2026-12-03",
       "note": "Automated from exchange daily report; units assumed tonnes, confirm against a GFEX bulletin once."
     }
   },
   "run_log": {
     "fx": {
       "status": "ok",
-      "time": "2026-12-02T15:14:58+08:00",
+      "time": "2026-12-03T20:00:55+08:00",
       "error": ""
     },
     "gfex-akshare": {
       "status": "ok",
-      "time": "2026-12-02T15:15:01+08:00",
+      "time": "2026-12-03T20:00:58+08:00",
       "error": ""
     },
     "curve": {
       "status": "ok",
-      "time": "2026-12-02T15:15:16+08:00",
+      "time": "2026-12-03T20:01:20+08:00",
       "error": ""
     },
     "receipts": {
       "status": "ok",
-      "time": "2026-12-02T15:16:26+08:00",
+      "time": "2026-12-03T20:02:07+08:00",
       "error": ""
     },
     "spot-99qh": {
       "status": "ok",
-      "time": "2026-12-02T15:18:19+08:00",
+      "time": "2026-12-03T20:04:32+08:00",
       "error": ""
     },
     "equities": {
       "status": "ok",
-      "time": "2026-12-02T15:18:20+08:00",
+      "time": "2026-12-03T20:04:33+08:00",
       "error": ""
     }
   },
@@ -266,6 +266,11 @@
       {
         "date": "2026-12-01",
         "usdcny": 6.6646,
+        "source": "ECB reference via Frankfurter v1"
+      },
+      {
+        "date": "2026-12-02",
+        "usdcny": 6.6605,
         "source": "ECB reference via Frankfurter v1"
       }
     ],
@@ -498,6 +503,24 @@
         "volume": 243343.0,
         "oi": 290508.0,
         "oi_change": -6266.0,
+        "note": "Sina daily bar via AKShare; settlement supplied separately by 100ppi"
+      },
+      {
+        "date": "2026-12-02",
+        "contract": "LC2701",
+        "close": 85880.0,
+        "volume": 333260.0,
+        "oi": 279430.0,
+        "oi_change": -11078.0,
+        "note": "Sina daily bar via AKShare; settlement supplied separately by 100ppi"
+      },
+      {
+        "date": "2026-12-03",
+        "contract": "LC2701",
+        "close": 88520.0,
+        "volume": 328723.0,
+        "oi": 258935.0,
+        "oi_change": -20495.0,
         "note": "Sina daily bar via AKShare; settlement supplied separately by 100ppi"
       }
     ],
@@ -2108,6 +2131,222 @@
         "volume": 147.0,
         "oi": 1878.0,
         "oi_change": 2.0
+      },
+      {
+        "date": "2026-12-02",
+        "contract": "LC2612",
+        "close": 86460.0,
+        "settle": 87020.0,
+        "volume": 728.0,
+        "oi": 9048.0,
+        "oi_change": -461.0
+      },
+      {
+        "date": "2026-12-02",
+        "contract": "LC2701",
+        "close": 85880.0,
+        "settle": 86320.0,
+        "volume": 333260.0,
+        "oi": 279430.0,
+        "oi_change": -11078.0
+      },
+      {
+        "date": "2026-12-02",
+        "contract": "LC2702",
+        "close": 84680.0,
+        "settle": 85140.0,
+        "volume": 3480.0,
+        "oi": 9810.0,
+        "oi_change": -520.0
+      },
+      {
+        "date": "2026-12-02",
+        "contract": "LC2703",
+        "close": 83880.0,
+        "settle": 84440.0,
+        "volume": 14065.0,
+        "oi": 23490.0,
+        "oi_change": 514.0
+      },
+      {
+        "date": "2026-12-02",
+        "contract": "LC2704",
+        "close": 84720.0,
+        "settle": 85080.0,
+        "volume": 1862.0,
+        "oi": 16993.0,
+        "oi_change": 390.0
+      },
+      {
+        "date": "2026-12-02",
+        "contract": "LC2705",
+        "close": 84340.0,
+        "settle": 85020.0,
+        "volume": 148180.0,
+        "oi": 256556.0,
+        "oi_change": 3962.0
+      },
+      {
+        "date": "2026-12-02",
+        "contract": "LC2706",
+        "close": 84100.0,
+        "settle": 84760.0,
+        "volume": 6363.0,
+        "oi": 33085.0,
+        "oi_change": 580.0
+      },
+      {
+        "date": "2026-12-02",
+        "contract": "LC2707",
+        "close": 84100.0,
+        "settle": 84900.0,
+        "volume": 1337.0,
+        "oi": 14687.0,
+        "oi_change": -144.0
+      },
+      {
+        "date": "2026-12-02",
+        "contract": "LC2708",
+        "close": 85000.0,
+        "settle": 84820.0,
+        "volume": 64.0,
+        "oi": 569.0,
+        "oi_change": -2.0
+      },
+      {
+        "date": "2026-12-02",
+        "contract": "LC2709",
+        "close": 85040.0,
+        "settle": 84660.0,
+        "volume": 418.0,
+        "oi": 1922.0,
+        "oi_change": 44.0
+      },
+      {
+        "date": "2026-12-02",
+        "contract": "LC2710",
+        "close": 84920.0,
+        "settle": 83500.0,
+        "volume": 14.0,
+        "oi": 86.0,
+        "oi_change": 8.0
+      },
+      {
+        "date": "2026-12-02",
+        "contract": "LC2711",
+        "close": 84500.0,
+        "settle": 83880.0,
+        "volume": 11.0,
+        "oi": 57.0,
+        "oi_change": 8.0
+      },
+      {
+        "date": "2026-12-03",
+        "contract": "LC2612",
+        "close": 90000.0,
+        "settle": 87580.0,
+        "volume": 771.0,
+        "oi": 9042.0,
+        "oi_change": -6.0
+      },
+      {
+        "date": "2026-12-03",
+        "contract": "LC2701",
+        "close": 88520.0,
+        "settle": 88880.0,
+        "volume": 328723.0,
+        "oi": 258935.0,
+        "oi_change": -20495.0
+      },
+      {
+        "date": "2026-12-03",
+        "contract": "LC2702",
+        "close": 87360.0,
+        "settle": 88080.0,
+        "volume": 4137.0,
+        "oi": 9414.0,
+        "oi_change": -396.0
+      },
+      {
+        "date": "2026-12-03",
+        "contract": "LC2703",
+        "close": 86560.0,
+        "settle": 87100.0,
+        "volume": 15836.0,
+        "oi": 23490.0,
+        "oi_change": 0.0
+      },
+      {
+        "date": "2026-12-03",
+        "contract": "LC2704",
+        "close": 86920.0,
+        "settle": 87620.0,
+        "volume": 1129.0,
+        "oi": 16807.0,
+        "oi_change": -186.0
+      },
+      {
+        "date": "2026-12-03",
+        "contract": "LC2705",
+        "close": 86800.0,
+        "settle": 87720.0,
+        "volume": 156895.0,
+        "oi": 254920.0,
+        "oi_change": -1636.0
+      },
+      {
+        "date": "2026-12-03",
+        "contract": "LC2706",
+        "close": 86740.0,
+        "settle": 87220.0,
+        "volume": 7781.0,
+        "oi": 32250.0,
+        "oi_change": -835.0
+      },
+      {
+        "date": "2026-12-03",
+        "contract": "LC2707",
+        "close": 86680.0,
+        "settle": 87440.0,
+        "volume": 1554.0,
+        "oi": 14755.0,
+        "oi_change": 68.0
+      },
+      {
+        "date": "2026-12-03",
+        "contract": "LC2708",
+        "close": 87600.0,
+        "settle": 87940.0,
+        "volume": 223.0,
+        "oi": 515.0,
+        "oi_change": -54.0
+      },
+      {
+        "date": "2026-12-03",
+        "contract": "LC2709",
+        "close": 87440.0,
+        "settle": 88180.0,
+        "volume": 1227.0,
+        "oi": 2105.0,
+        "oi_change": 183.0
+      },
+      {
+        "date": "2026-12-03",
+        "contract": "LC2710",
+        "close": 86480.0,
+        "settle": 85940.0,
+        "volume": 28.0,
+        "oi": 83.0,
+        "oi_change": -3.0
+      },
+      {
+        "date": "2026-12-03",
+        "contract": "LC2711",
+        "close": 89000.0,
+        "settle": 89000.0,
+        "volume": 4.0,
+        "oi": 57.0,
+        "oi_change": 0.0
       }
     ],
     "sgx_licf": [
@@ -2268,20 +2507,35 @@
         "quantity": 12024.0,
         "change": -1049.0,
         "derived": false,
-        "source": "AKShare GFEX warehouse receipt bulletin (column shape unverified)"
+        "source": "AKShare futures_receipt (exchange daily report)"
       },
       {
         "date": "2026-11-30",
         "quantity": 4923.0,
         "change": -7101.0,
         "derived": false,
-        "source": "AKShare GFEX warehouse receipt bulletin (column shape unverified)"
+        "source": "AKShare futures_receipt (exchange daily report)"
       },
       {
         "date": "2026-12-01",
         "quantity": 5293.0,
         "derived": false,
-        "source": "AKShare GFEX warehouse receipt bulletin (column shape unverified)"
+        "source": "AKShare futures_receipt (exchange daily report)",
+        "change": 370.0
+      },
+      {
+        "date": "2026-12-02",
+        "quantity": 6573.0,
+        "change": 1280.0,
+        "derived": false,
+        "source": "AKShare futures_receipt (exchange daily report)"
+      },
+      {
+        "date": "2026-12-03",
+        "quantity": 6981.0,
+        "change": 408.0,
+        "derived": false,
+        "source": "AKShare futures_receipt (exchange daily report)"
       }
     ],
     "spodumene": [
@@ -2506,6 +2760,12 @@
         "date": "2026-12-02",
         "ltr": 0.574999988079071,
         "pls": 2.75,
+        "intraday": false
+      },
+      {
+        "date": "2026-12-03",
+        "ltr": 0.6100000143051147,
+        "pls": 2.8499999046325684,
         "intraday": false
       }
     ],
