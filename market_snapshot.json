@@ -1,8 +1,8 @@
 {
   "schema": "lithium-monitor/6",
-  "generated_at": "2026-12-03T20:04:33+08:00",
-  "fx_usdcny": 6.6605,
-  "fx_date": "2026-12-02",
+  "generated_at": "2026-12-05T02:23:32+08:00",
+  "fx_usdcny": 6.6706,
+  "fx_date": "2026-12-04",
   "params": {
     "li2o_to_lce": 2.473,
     "sc6_grade_pct": 6.0,
@@ -20,12 +20,12 @@
   "feeds": {
     "fx": {
       "status": "ok",
-      "last_date": "2026-12-02",
+      "last_date": "2026-12-04",
       "note": "ECB reference rate, published ~16:00 CET: the 17:37 AWST job normally sees the previous ECB business day. Reference rate, not a live quote."
     },
     "curve": {
       "status": "ok",
-      "last_date": "2026-12-03",
+      "last_date": "2026-12-04",
       "note": "12 contracts. Uses the Sina settle column when present, else close. Expiry dates are not modelled."
     },
     "smm_spot": {
@@ -35,44 +35,44 @@
     },
     "equities": {
       "status": "ok",
-      "last_date": "2026-12-03",
+      "last_date": "2026-12-04",
       "note": "LTR.AX / PLS.AX via yfinance (unofficial). Bars dated today before 16:30 Sydney are flagged intraday and excluded from comparisons."
     },
     "receipts": {
       "status": "ok",
-      "last_date": "2026-12-03",
+      "last_date": "2026-12-04",
       "note": "Automated from exchange daily report; units assumed tonnes, confirm against a GFEX bulletin once."
     }
   },
   "run_log": {
     "fx": {
       "status": "ok",
-      "time": "2026-12-03T20:00:55+08:00",
+      "time": "2026-12-05T02:20:26+08:00",
       "error": ""
     },
     "gfex-akshare": {
       "status": "ok",
-      "time": "2026-12-03T20:00:58+08:00",
+      "time": "2026-12-05T02:20:27+08:00",
       "error": ""
     },
     "curve": {
       "status": "ok",
-      "time": "2026-12-03T20:01:20+08:00",
+      "time": "2026-12-05T02:20:41+08:00",
       "error": ""
     },
     "receipts": {
       "status": "ok",
-      "time": "2026-12-03T20:02:07+08:00",
+      "time": "2026-12-05T02:21:05+08:00",
       "error": ""
     },
     "spot-99qh": {
       "status": "ok",
-      "time": "2026-12-03T20:04:32+08:00",
+      "time": "2026-12-05T02:23:31+08:00",
       "error": ""
     },
     "equities": {
       "status": "ok",
-      "time": "2026-12-03T20:04:33+08:00",
+      "time": "2026-12-05T02:23:32+08:00",
       "error": ""
     }
   },
@@ -271,6 +271,16 @@
       {
         "date": "2026-12-02",
         "usdcny": 6.6605,
+        "source": "ECB reference via Frankfurter v1"
+      },
+      {
+        "date": "2026-12-03",
+        "usdcny": 6.6587,
+        "source": "ECB reference via Frankfurter v1"
+      },
+      {
+        "date": "2026-12-04",
+        "usdcny": 6.6706,
         "source": "ECB reference via Frankfurter v1"
       }
     ],
@@ -521,6 +531,15 @@
         "volume": 328723.0,
         "oi": 258935.0,
         "oi_change": -20495.0,
+        "note": "Sina daily bar via AKShare; settlement supplied separately by 100ppi"
+      },
+      {
+        "date": "2026-12-04",
+        "contract": "LC2701",
+        "close": 85340.0,
+        "volume": 217530.0,
+        "oi": 243509.0,
+        "oi_change": -15426.0,
         "note": "Sina daily bar via AKShare; settlement supplied separately by 100ppi"
       }
     ],
@@ -2347,6 +2366,114 @@
         "volume": 4.0,
         "oi": 57.0,
         "oi_change": 0.0
+      },
+      {
+        "date": "2026-12-04",
+        "contract": "LC2612",
+        "close": 85360.0,
+        "settle": 85760.0,
+        "volume": 1485.0,
+        "oi": 5643.0,
+        "oi_change": -3399.0
+      },
+      {
+        "date": "2026-12-04",
+        "contract": "LC2701",
+        "close": 85340.0,
+        "settle": 86200.0,
+        "volume": 217530.0,
+        "oi": 243509.0,
+        "oi_change": -15426.0
+      },
+      {
+        "date": "2026-12-04",
+        "contract": "LC2702",
+        "close": 84320.0,
+        "settle": 85220.0,
+        "volume": 3430.0,
+        "oi": 9428.0,
+        "oi_change": 14.0
+      },
+      {
+        "date": "2026-12-04",
+        "contract": "LC2703",
+        "close": 83380.0,
+        "settle": 84360.0,
+        "volume": 9930.0,
+        "oi": 24426.0,
+        "oi_change": 936.0
+      },
+      {
+        "date": "2026-12-04",
+        "contract": "LC2704",
+        "close": 83680.0,
+        "settle": 84740.0,
+        "volume": 1426.0,
+        "oi": 16401.0,
+        "oi_change": -406.0
+      },
+      {
+        "date": "2026-12-04",
+        "contract": "LC2705",
+        "close": 83640.0,
+        "settle": 84500.0,
+        "volume": 112297.0,
+        "oi": 261005.0,
+        "oi_change": 6085.0
+      },
+      {
+        "date": "2026-12-04",
+        "contract": "LC2706",
+        "close": 83300.0,
+        "settle": 84440.0,
+        "volume": 8005.0,
+        "oi": 33216.0,
+        "oi_change": 966.0
+      },
+      {
+        "date": "2026-12-04",
+        "contract": "LC2707",
+        "close": 83320.0,
+        "settle": 83660.0,
+        "volume": 4055.0,
+        "oi": 16016.0,
+        "oi_change": 1261.0
+      },
+      {
+        "date": "2026-12-04",
+        "contract": "LC2708",
+        "close": 84720.0,
+        "settle": 86200.0,
+        "volume": 8.0,
+        "oi": 515.0,
+        "oi_change": 0.0
+      },
+      {
+        "date": "2026-12-04",
+        "contract": "LC2709",
+        "close": 83900.0,
+        "settle": 84740.0,
+        "volume": 855.0,
+        "oi": 2358.0,
+        "oi_change": 253.0
+      },
+      {
+        "date": "2026-12-04",
+        "contract": "LC2710",
+        "close": 86540.0,
+        "settle": 86540.0,
+        "volume": 2.0,
+        "oi": 81.0,
+        "oi_change": -2.0
+      },
+      {
+        "date": "2026-12-04",
+        "contract": "LC2711",
+        "close": 82880.0,
+        "settle": 83320.0,
+        "volume": 14.0,
+        "oi": 64.0,
+        "oi_change": 7.0
       }
     ],
     "sgx_licf": [
@@ -2534,6 +2661,13 @@
         "date": "2026-12-03",
         "quantity": 6981.0,
         "change": 408.0,
+        "derived": false,
+        "source": "AKShare futures_receipt (exchange daily report)"
+      },
+      {
+        "date": "2026-12-04",
+        "quantity": 9183.0,
+        "change": 2202.0,
         "derived": false,
         "source": "AKShare futures_receipt (exchange daily report)"
       }
@@ -2766,6 +2900,12 @@
         "date": "2026-12-03",
         "ltr": 0.6100000143051147,
         "pls": 2.8499999046325684,
+        "intraday": false
+      },
+      {
+        "date": "2026-12-04",
+        "ltr": 0.5699999928474426,
+        "pls": 2.700000047683716,
         "intraday": false
       }
     ],
