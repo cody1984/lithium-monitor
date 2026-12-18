@@ -1,8 +1,8 @@
 {
   "schema": "lithium-monitor/6",
-  "generated_at": "2026-12-18T00:03:44+08:00",
-  "fx_usdcny": 6.7051,
-  "fx_date": "2026-12-17",
+  "generated_at": "2026-12-18T23:57:40+08:00",
+  "fx_usdcny": 6.7038,
+  "fx_date": "2026-12-18",
   "params": {
     "li2o_to_lce": 2.473,
     "sc6_grade_pct": 6.0,
@@ -20,59 +20,59 @@
   "feeds": {
     "fx": {
       "status": "ok",
-      "last_date": "2026-12-17",
+      "last_date": "2026-12-18",
       "note": "ECB reference rate, published ~16:00 CET: the 17:37 AWST job normally sees the previous ECB business day. Reference rate, not a live quote."
     },
     "curve": {
       "status": "ok",
-      "last_date": "2026-12-17",
+      "last_date": "2026-12-18",
       "note": "13 contracts. Uses the Sina settle column when present, else close. Expiry dates are not modelled."
     },
     "smm_spot": {
       "status": "proxy",
-      "last_date": "2026-12-17",
+      "last_date": "2026-12-18",
       "note": "Automated leg is 100ppi battery-grade spot - a proxy for SMM. Existing SMM rows are never overwritten."
     },
     "equities": {
       "status": "ok",
-      "last_date": "2026-12-17",
+      "last_date": "2026-12-18",
       "note": "LTR.AX / PLS.AX via yfinance (unofficial). Bars dated today before 16:30 Sydney are flagged intraday and excluded from comparisons."
     },
     "receipts": {
       "status": "ok",
-      "last_date": "2026-12-16",
+      "last_date": "2026-12-17",
       "note": "Automated from exchange daily report; units assumed tonnes, confirm against a GFEX bulletin once."
     }
   },
   "run_log": {
     "fx": {
       "status": "ok",
-      "time": "2026-12-18T00:02:24+08:00",
+      "time": "2026-12-18T23:56:22+08:00",
       "error": ""
     },
     "gfex-akshare": {
       "status": "ok",
-      "time": "2026-12-18T00:02:25+08:00",
+      "time": "2026-12-18T23:56:24+08:00",
       "error": ""
     },
     "curve": {
       "status": "ok",
-      "time": "2026-12-18T00:02:40+08:00",
+      "time": "2026-12-18T23:56:39+08:00",
       "error": ""
     },
     "receipts": {
       "status": "ok",
-      "time": "2026-12-18T00:03:22+08:00",
+      "time": "2026-12-18T23:57:27+08:00",
       "error": ""
     },
     "spot-99qh": {
       "status": "ok",
-      "time": "2026-12-18T00:03:43+08:00",
+      "time": "2026-12-18T23:57:40+08:00",
       "error": ""
     },
     "equities": {
       "status": "ok",
-      "time": "2026-12-18T00:03:44+08:00",
+      "time": "2026-12-18T23:57:40+08:00",
       "error": ""
     }
   },
@@ -166,167 +166,172 @@
       {
         "date": "2026-11-03",
         "usdcny": 6.6723,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-04",
         "usdcny": 6.6723,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-05",
         "usdcny": 6.6684,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-06",
         "usdcny": 6.6713,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-09",
         "usdcny": 6.6728,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-10",
         "usdcny": 6.6703,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-11",
         "usdcny": 6.6707,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-12",
         "usdcny": 6.6683,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-13",
         "usdcny": 6.6719,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-16",
         "usdcny": 6.6665,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-17",
         "usdcny": 6.6661,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-18",
         "usdcny": 6.6672,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-19",
         "usdcny": 6.6667,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-20",
         "usdcny": 6.6777,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-23",
         "usdcny": 6.6647,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-24",
         "usdcny": 6.6645,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-25",
         "usdcny": 6.6757,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-26",
         "usdcny": 6.6602,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-27",
         "usdcny": 6.6544,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-11-30",
         "usdcny": 6.6525,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-12-01",
         "usdcny": 6.6646,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-12-02",
         "usdcny": 6.6605,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-12-03",
         "usdcny": 6.6587,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-12-04",
         "usdcny": 6.6706,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-12-07",
         "usdcny": 6.6657,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-12-08",
         "usdcny": 6.6735,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-12-09",
         "usdcny": 6.6744,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-12-10",
         "usdcny": 6.6722,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-12-11",
         "usdcny": 6.6806,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-12-14",
         "usdcny": 6.692,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-12-15",
         "usdcny": 6.6986,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-12-16",
         "usdcny": 6.7118,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
       },
       {
         "date": "2026-12-17",
         "usdcny": 6.7051,
-        "source": "ECB via Frankfurter v2 (response shape unverified)"
+        "source": "ECB reference via Frankfurter v1"
+      },
+      {
+        "date": "2026-12-18",
+        "usdcny": 6.7038,
+        "source": "ECB reference via Frankfurter v1"
       }
     ],
     "smm_spot": [
@@ -499,6 +504,13 @@
       {
         "date": "2026-12-17",
         "avg": 91500.0,
+        "verified": false,
+        "source": "100ppi",
+        "note": "100ppi battery-grade spot via AKShare - proxy for SMM"
+      },
+      {
+        "date": "2026-12-18",
+        "avg": 92000.0,
         "verified": false,
         "source": "100ppi",
         "note": "100ppi battery-grade spot via AKShare - proxy for SMM"
@@ -752,6 +764,15 @@
         "volume": 65976.0,
         "oi": 100737.0,
         "oi_change": -13372.0,
+        "note": "Sina daily bar via AKShare; settlement supplied separately by 100ppi"
+      },
+      {
+        "date": "2026-12-18",
+        "contract": "LC2701",
+        "close": 92460.0,
+        "volume": 44905.0,
+        "oi": 93333.0,
+        "oi_change": -7404.0,
         "note": "Sina daily bar via AKShare; settlement supplied separately by 100ppi"
       }
     ],
@@ -3639,6 +3660,114 @@
         "volume": 8.0,
         "oi": 73.0,
         "oi_change": 6.0
+      },
+      {
+        "date": "2026-12-18",
+        "contract": "LC2701",
+        "close": 92460.0,
+        "settle": 92780.0,
+        "volume": 44905.0,
+        "oi": 93333.0,
+        "oi_change": -7404.0
+      },
+      {
+        "date": "2026-12-18",
+        "contract": "LC2702",
+        "close": 91000.0,
+        "settle": 91240.0,
+        "volume": 5838.0,
+        "oi": 15880.0,
+        "oi_change": 1053.0
+      },
+      {
+        "date": "2026-12-18",
+        "contract": "LC2703",
+        "close": 90660.0,
+        "settle": 91100.0,
+        "volume": 11676.0,
+        "oi": 30574.0,
+        "oi_change": -395.0
+      },
+      {
+        "date": "2026-12-18",
+        "contract": "LC2704",
+        "close": 91440.0,
+        "settle": 91420.0,
+        "volume": 2869.0,
+        "oi": 15984.0,
+        "oi_change": 754.0
+      },
+      {
+        "date": "2026-12-18",
+        "contract": "LC2705",
+        "close": 91500.0,
+        "settle": 91780.0,
+        "volume": 230027.0,
+        "oi": 363440.0,
+        "oi_change": 3919.0
+      },
+      {
+        "date": "2026-12-18",
+        "contract": "LC2706",
+        "close": 91460.0,
+        "settle": 91560.0,
+        "volume": 5495.0,
+        "oi": 34300.0,
+        "oi_change": -222.0
+      },
+      {
+        "date": "2026-12-18",
+        "contract": "LC2707",
+        "close": 91320.0,
+        "settle": 91260.0,
+        "volume": 3519.0,
+        "oi": 23721.0,
+        "oi_change": 293.0
+      },
+      {
+        "date": "2026-12-18",
+        "contract": "LC2708",
+        "close": 91360.0,
+        "settle": 91840.0,
+        "volume": 33.0,
+        "oi": 593.0,
+        "oi_change": -7.0
+      },
+      {
+        "date": "2026-12-18",
+        "contract": "LC2709",
+        "close": 91400.0,
+        "settle": 91380.0,
+        "volume": 1310.0,
+        "oi": 6676.0,
+        "oi_change": 665.0
+      },
+      {
+        "date": "2026-12-18",
+        "contract": "LC2710",
+        "close": 90980.0,
+        "settle": 91260.0,
+        "volume": 16.0,
+        "oi": 105.0,
+        "oi_change": 8.0
+      },
+      {
+        "date": "2026-12-18",
+        "contract": "LC2711",
+        "close": 91180.0,
+        "settle": 91880.0,
+        "volume": 14.0,
+        "oi": 79.0,
+        "oi_change": 6.0
+      },
+      {
+        "date": "2026-12-18",
+        "contract": "LC2712",
+        "close": 90800.0,
+        "settle": 91140.0,
+        "volume": 16.0,
+        "oi": 81.0,
+        "oi_change": 16.0
       }
     ],
     "sgx_licf": [
@@ -3887,6 +4016,12 @@
       {
         "date": "2026-12-16",
         "quantity": 10407.0,
+        "derived": false,
+        "source": "AKShare GFEX warehouse receipt bulletin (column shape unverified)"
+      },
+      {
+        "date": "2026-12-17",
+        "quantity": 9992.0,
         "derived": false,
         "source": "AKShare GFEX warehouse receipt bulletin (column shape unverified)"
       }
@@ -4179,6 +4314,12 @@
         "date": "2026-12-17",
         "ltr": 0.5550000071525574,
         "pls": 2.5899999141693115,
+        "intraday": false
+      },
+      {
+        "date": "2026-12-18",
+        "ltr": 0.5600000023841858,
+        "pls": 2.680000066757202,
         "intraday": false
       }
     ],
