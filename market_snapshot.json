@@ -1,6 +1,6 @@
 {
   "schema": "lithium-monitor/6",
-  "generated_at": "2026-12-18T23:57:40+08:00",
+  "generated_at": "2026-12-19T23:10:53+08:00",
   "fx_usdcny": 6.7038,
   "fx_date": "2026-12-18",
   "params": {
@@ -40,39 +40,39 @@
     },
     "receipts": {
       "status": "ok",
-      "last_date": "2026-12-17",
+      "last_date": "2026-12-18",
       "note": "Automated from exchange daily report; units assumed tonnes, confirm against a GFEX bulletin once."
     }
   },
   "run_log": {
     "fx": {
       "status": "ok",
-      "time": "2026-12-18T23:56:22+08:00",
+      "time": "2026-12-19T23:09:47+08:00",
       "error": ""
     },
     "gfex-akshare": {
       "status": "ok",
-      "time": "2026-12-18T23:56:24+08:00",
+      "time": "2026-12-19T23:09:49+08:00",
       "error": ""
     },
     "curve": {
       "status": "ok",
-      "time": "2026-12-18T23:56:39+08:00",
+      "time": "2026-12-19T23:10:13+08:00",
       "error": ""
     },
     "receipts": {
       "status": "ok",
-      "time": "2026-12-18T23:57:27+08:00",
+      "time": "2026-12-19T23:10:33+08:00",
       "error": ""
     },
     "spot-99qh": {
       "status": "ok",
-      "time": "2026-12-18T23:57:40+08:00",
+      "time": "2026-12-19T23:10:53+08:00",
       "error": ""
     },
     "equities": {
       "status": "ok",
-      "time": "2026-12-18T23:57:40+08:00",
+      "time": "2026-12-19T23:10:53+08:00",
       "error": ""
     }
   },
@@ -4005,25 +4005,35 @@
         "quantity": 12846.0,
         "change": -482.0,
         "derived": false,
-        "source": "AKShare GFEX warehouse receipt bulletin (column shape unverified)"
+        "source": "AKShare futures_receipt (exchange daily report)"
       },
       {
         "date": "2026-12-15",
         "quantity": 11896.0,
         "derived": false,
-        "source": "AKShare GFEX warehouse receipt bulletin (column shape unverified)"
+        "source": "AKShare futures_receipt (exchange daily report)",
+        "change": -950.0
       },
       {
         "date": "2026-12-16",
         "quantity": 10407.0,
         "derived": false,
-        "source": "AKShare GFEX warehouse receipt bulletin (column shape unverified)"
+        "source": "AKShare futures_receipt (exchange daily report)",
+        "change": -1489.0
       },
       {
         "date": "2026-12-17",
         "quantity": 9992.0,
         "derived": false,
-        "source": "AKShare GFEX warehouse receipt bulletin (column shape unverified)"
+        "source": "AKShare futures_receipt (exchange daily report)",
+        "change": -415.0
+      },
+      {
+        "date": "2026-12-18",
+        "quantity": 9902.0,
+        "change": -90.0,
+        "derived": false,
+        "source": "AKShare futures_receipt (exchange daily report)"
       }
     ],
     "spodumene": [
